@@ -3,7 +3,7 @@
 ## Features:
 * Ability to Login/Register;
 * Moderator privileges;
-* High level of protection;
+* High security level;
 * Ability to post your stuff (with photos, price and description attached), so that other users/guests could check it out!
 * News section for students to view recent news that they may be interested in;
 * Responsive, minimalistic and intuitive design.
